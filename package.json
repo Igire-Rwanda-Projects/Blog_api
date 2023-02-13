@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "babel-node  ./index.js",
-    "dev-start": "nodemon --exec babel-node  ./index.js",
+    "start": "node init && babel-node  ./index.js",
+    "dev-start": "node init && nodemon --exec babel-node  ./index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "laetitia",
